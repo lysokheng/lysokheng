@@ -9,8 +9,8 @@
 
   <p>
     <a href="https://lysokheng.vercel.app"><img src="https://img.shields.io/badge/Live%20Portfolio-lysokheng.vercel.app-38bdf8?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Portfolio" /></a>
-    <a href="https://gateerp.app"><img src="https://img.shields.io/badge/GateERP-gateerp.app-0A748E?style=for-the-badge&logo=odoo&logoColor=white" alt="GateERP Platform" /></a>
-    <a href="https://pub.dev/packages/khqr_flutter"><img src="https://img.shields.io/badge/Pub.dev-khqr__flutter-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Pub.dev Package" /></a>
+    <a href="https://pub.dev/packages/khqr_flutter"><img src="https://img.shields.io/badge/Pub.dev-khqr__flutter-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="khqr_flutter on pub.dev" /></a>
+    <a href="https://pub.dev/packages/flutter_canvas_watermark"><img src="https://img.shields.io/badge/Pub.dev-flutter__canvas__watermark-10b981?style=for-the-badge&logo=dart&logoColor=white" alt="flutter_canvas_watermark on pub.dev" /></a>
     <a href="https://t.me/lysokheng_portfolio_bot"><img src="https://img.shields.io/badge/Telegram%20Bot-Instant%20Alert-229ed9?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram Alert" /></a>
   </p>
 </div>
@@ -19,27 +19,24 @@
 
 ### 🚀 About Me
 
-I am an **Operation Manager**, **Mobile & Tech Lead**, and **Platform Architect** building multi-tenant enterprise ERP platforms, full-lifecycle cross-platform mobile ecosystems, real-time collaboration systems, and FinTech payment solutions.
+I am an **Operation Manager**, **Mobile & Tech Lead**, and **Platform Architect** focused on building scalable enterprise software systems, full-lifecycle cross-platform mobile ecosystems, real-time media applications, and FinTech payment solutions.
 
-* 🏢 **Operation Manager & Platform Architect** at **[Codingate Technology](https://codingate.com)** & **[GateKhmer.ai](https://gatekhmer.ai)** — Directing engineering operations, technical delivery, and cross-functional Project Coordinator & Business Analyst workflows across enterprise accounts.
-* 🧩 **Enterprise ERP Architecture (`GateERP`)** — Leading development and technical architecture for **[GateERP](https://gateerp.app)** (Odoo 19, Python, PostgreSQL, Docker) across multi-industry verticals (Education, Real Estate & Construction, Manufacturing & MRP, Hospitality, Commerce, Agriculture, Banking & Accounting) alongside **Gate-ERP Mobile** (Flutter cross-platform shell & white-label builds).
-* 📱 **Mobile & Full-Stack Ecosystem (`GateKhmer.ai`)** — Leading engineering across Flutter mobile apps (`Android`, `iOS`, `macOS`, `Windows`, `Web`), Laravel APIs, real-time Node.js/Socket.IO/Prisma messaging & collaboration, React/TypeScript admin portals, and centralized Keycloak SSO (OAuth2/OIDC).
+* 🏢 **Operation Manager & Platform Architect** at **[Codingate Technology](https://codingate.com)** & **[GateKhmer.ai](https://gatekhmer.ai)** — Leading technical delivery, engineering operations, and cross-platform mobile architecture for enterprise software products.
+* 📱 **Cross-Platform Mobile Engineering** — Designing and shipping production Flutter applications across Android, iOS, macOS, Windows, and Web with Clean Architecture, offline-first synchronization, and automated release pipelines.
 * 💳 **FinTech & National Payment Rails** — Specializing in National Bank of Cambodia **Bakong KHQR** EMVCo TLV encoding, dynamic merchant QR generation, mobile banking deep-links, and secure real-time webhook verification.
 * 📦 **Open Source Author** — Creator and maintainer of [`khqr_flutter`](https://pub.dev/packages/khqr_flutter), [`flutter_canvas_watermark`](https://pub.dev/packages/flutter_canvas_watermark), and [`chat_ui_flex`](https://pub.dev/packages/chat_ui_flex) on pub.dev.
-* ⚡ **Core Philosophy** — Clean Architecture (BLoC/Riverpod/GetX), offline-first data synchronization, multi-tenant security & SSO hygiene, and high-reliability production delivery.
+* ⚡ **Core Philosophy** — Clean Architecture (BLoC/Riverpod/GetX), offline-first local data synchronization, automated testing, and high-reliability production delivery.
 
 ---
 
-### 🌟 Featured Projects & Highlights
+### 🌟 Featured Open-Source & Independent Projects
 
-| Project | Role / Scope | Key Technologies | Links |
+| Project | Role | Key Technologies | Links |
 | :--- | :--- | :--- | :--- |
-| **GateERP** | Operation Manager & Platform Architect | Odoo 19 ERP, Python, PostgreSQL, Multi-Tenant SaaS, Docker, Nginx | [Platform](https://gateerp.app) |
-| **Gate-ERP Mobile** | Mobile & Tech Lead | Flutter 3, Dart, WebView Bridge, FCM, White-Label Mobile Builds | [Platform](https://gateerp.app) |
-| **GateKhmer.ai** | Mobile & Tech Lead | Flutter, Laravel, Node.js, Socket.IO, Prisma, React 18, TypeScript, Keycloak SSO, Mediasoup SFU | [Platform](https://gatekhmer.ai) |
-| **`khqr_flutter`** | Open Source Creator & Maintainer | Flutter, Dart, NBC Bakong KHQR, EMVCo TLV, CRC-16, Banking Deep-Links | [pub.dev](https://pub.dev/packages/khqr_flutter) |
-| **`flutter_canvas_watermark`** | Open Source Creator & Maintainer | Flutter, Dart, GPU CustomPainter, Forensic DRM Watermarking | [pub.dev](https://pub.dev/packages/flutter_canvas_watermark) |
-| **`chat_ui_flex`** | Open Source Creator & Maintainer | Flutter, Dart, BLoC, Customizable Chat Bubble Theming, Zero Dependencies | [pub.dev](https://pub.dev/packages/chat_ui_flex) |
+| **`khqr_flutter`** | Creator & Maintainer | Flutter, Dart, NBC Bakong KHQR, EMVCo TLV, CRC-16, Banking Deep-Links | [pub.dev](https://pub.dev/packages/khqr_flutter) |
+| **`flutter_canvas_watermark`** | Creator & Maintainer | Flutter, Dart, GPU CustomPainter, Forensic DRM Watermarking | [pub.dev](https://pub.dev/packages/flutter_canvas_watermark) |
+| **`chat_ui_flex`** | Creator & Maintainer | Flutter, Dart, BLoC, Customizable Chat Bubble Theming, Zero Dependencies | [pub.dev](https://pub.dev/packages/chat_ui_flex) |
+| **Interactive OSS & FinTech Lab** | Creator | Live KHQR & Architecture Simulators, Vanilla JS/CSS, Edge Hosting | [Live Demos](https://lysokheng.vercel.app/#demos) |
 
 ---
 
@@ -61,27 +58,15 @@ I am an **Operation Manager**, **Mobile & Tech Lead**, and **Platform Architect*
     </td>
   </tr>
   <tr>
-    <td><b>Enterprise ERP & Web</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/Odoo%2019%20ERP-714B67?style=flat-square&logo=odoo&logoColor=white" />
-      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-      <img src="https://img.shields.io/badge/React%2018-61DAFB?style=flat-square&logo=react&logoColor=black" />
-      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-      <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-      <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-      <img src="https://img.shields.io/badge/Keycloak%20SSO-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" />
-    </td>
-  </tr>
-  <tr>
-    <td><b>Backend & APIs</b></td>
+    <td><b>Backend & Web</b></td>
     <td>
       <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
-      <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" />
+      <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
       <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
       <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
-      <img src="https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white" />
     </td>
   </tr>
   <tr>
@@ -109,7 +94,6 @@ I am an **Operation Manager**, **Mobile & Tech Lead**, and **Platform Architect*
       <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       <img src="https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white" />
       <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat-square&logo=cloudflare&logoColor=white" />
-      <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=flat-square&logo=digitalocean&logoColor=white" />
       <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white" />
       <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
       <img src="https://img.shields.io/badge/App%20Store-0D96F6?style=flat-square&logo=apple&logoColor=white" />
@@ -135,7 +119,7 @@ I am an **Operation Manager**, **Mobile & Tech Lead**, and **Platform Architect*
 
 ### 🤝 Let's Connect & Collaborate
 
-I am available for **Mobile & Platform Architecture consulting**, **enterprise cross-platform Flutter & ERP engineering**, **FinTech / Bakong KHQR integrations**, and **custom software builds**.
+I am available for **Mobile & Cross-Platform Flutter architecture consulting**, **FinTech / Bakong KHQR integrations**, and **open-source collaboration**.
 
 * 🌐 **Interactive Portfolio:** [lysokheng.vercel.app](https://lysokheng.vercel.app)
 * 💬 **Instant Telegram Alert:** Message me directly via [@lysokheng_portfolio_bot](https://t.me/lysokheng_portfolio_bot) or [@lysokheng_huot](https://t.me/lysokheng_huot)
@@ -143,3 +127,7 @@ I am available for **Mobile & Platform Architecture consulting**, **enterprise c
 * 🎯 **Fiverr Pro Services:** [fiverr.com/cp/pro-freelancers](https://www.fiverr.com/cp/pro-freelancers)
 * 📄 **Download Full CV:** [Huot_Lysokheng_CV.pdf](https://lysokheng.vercel.app/Huot_Lysokheng_CV.pdf)
 * 📧 **Direct Email:** [lysokheng.huot@gmail.com](mailto:lysokheng.huot@gmail.com)
+
+---
+
+> *Note: All open-source packages, personal repositories, and independent projects on this profile are created in a personal capacity and are strictly independent of my employer.*
